@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Rachelle</title>
+    <meta name="description" content="A little something for our one year." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,600&family=Caveat:wght@500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="grain"></div>
+    </div>
+
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <!-- SCENE 0: Sealed envelope -->
+    <section class="scene scene-envelope is-active" id="scene-envelope" data-scene="envelope">
+      <div class="envelope-stage">
+        <p class="whisper">psst… this is for you</p>
+        <button class="envelope" id="open-envelope" type="button" aria-label="Open the envelope">
+          <span class="envelope-shadow"></span>
+          <span class="envelope-body">
+            <span class="envelope-flap"></span>
+            <span class="envelope-pocket"></span>
+            <span class="wax-seal">
+              <span class="wax-heart" aria-hidden="true"></span>
+            </span>
+            <span class="envelope-name">Rachelle</span>
+          </span>
+        </button>
+        <p class="hint">tap the seal to open</p>
+      </div>
+    </section>
+
+    <!-- SCENE 1: The letter -->
+    <section class="scene scene-letter" id="scene-letter" data-scene="letter" hidden>
+      <article class="letter" id="letter">
+        <p class="letter-date">one whole year later…</p>
+        <h1 class="letter-title">Hey Rachelle,</h1>
+        <div class="letter-body">
+          <p>
+            I somehow talked the cutest girl I know into dating me for
+            <em>an entire year</em>. Science still can’t explain it.
+          </p>
+          <p>
+            So tonight isn’t just dinner. It’s a tiny adventure I planned just
+            for us — a little cheesy, a little fancy, and 100% you-and-me.
+          </p>
+          <p class="handwritten">Ready to see what we’re doing?</p>
+        </div>
+        <button class="cta" id="reveal-plan" type="button">
+          Show me tonight
+          <span class="cta-spark" aria-hidden="true"></span>
+        </button>
+      </article>
+    </section>
+
+    <!-- SCENE 2: Itinerary -->
+    <section class="scene scene-plan" id="scene-plan" data-scene="plan" hidden>
+      <header class="plan-header">
+        <p class="eyebrow">tonight’s itinerary</p>
+        <h2 class="plan-title">Our One-Year Night</h2>
+        <p class="plan-sub">Tap each stop to unlock it — no peeking ahead.</p>
+      </header>
+
+      <ol class="stops" id="stops">
+        <li class="stop is-locked" data-stop="0">
+          <button class="stop-card" type="button" disabled>
+            <span class="stop-lock" aria-hidden="true"></span>
+            <span class="stop-meta">
+              <span class="stop-time">6:30</span>
+              <span class="stop-label">Stop One</span>
+            </span>
+            <span class="stop-tease">a little cheesy first…</span>
+          </button>
+          <div class="stop-reveal" hidden>
+            <div class="stop-visual booth" aria-hidden="true">
+              <div class="booth-frame">
+                <div class="booth-flash"></div>
+                <div class="booth-strip">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="stop-copy">
+              <p class="stop-kicker">6:30 PM</p>
+              <h3>Strip Club Photo Booth</h3>
+              <p>
+                Before sushi, we’re getting ridiculous. Props, poses, and
+                photographic evidence that we’re still deeply unserious about
+                being in love.
+              </p>
+              <p class="cheesy">Warning: extreme cuteness incoming.</p>
+            </div>
+          </div>
+        </li>
+
+        <li class="stop is-locked" data-stop="1">
+          <button class="stop-card" type="button" disabled>
+            <span class="stop-lock" aria-hidden="true"></span>
+            <span class="stop-meta">
+              <span class="stop-time">7:30</span>
+              <span class="stop-label">Stop Two</span>
+            </span>
+            <span class="stop-tease">the main event…</span>
+          </button>
+          <div class="stop-reveal" hidden>
+            <div class="stop-visual sushi" aria-hidden="true">
+              <div class="sushi-plate">
+                <span class="nigiri n1"></span>
+                <span class="nigiri n2"></span>
+                <span class="nigiri n3"></span>
+                <span class="chop"></span>
+              </div>
+            </div>
+            <div class="stop-copy">
+              <p class="stop-kicker">7:30 PM · Reservation</p>
+              <h3>Momotaro</h3>
+              <p>
+                Sushi for my favorite person. Soft lights, good bites, and me
+                pretending I know what omakase means.
+              </p>
+              <p class="cheesy">Table for two. Hearts for days.</p>
+            </div>
+          </div>
+        </li>
+
+        <li class="stop is-locked" data-stop="2">
+          <button class="stop-card" type="button" disabled>
+            <span class="stop-lock" aria-hidden="true"></span>
+            <span class="stop-meta">
+              <span class="stop-time">after</span>
+              <span class="stop-label">Stop Three</span>
+            </span>
+            <span class="stop-tease">and then we linger…</span>
+          </button>
+          <div class="stop-reveal" hidden>
+            <div class="stop-visual bird" aria-hidden="true">
+              <div class="vinyl">
+                <div class="vinyl-label"></div>
+              </div>
+              <div class="notes">
+                <span>♪</span><span>♫</span><span>♪</span>
+              </div>
+            </div>
+            <div class="stop-copy">
+              <p class="stop-kicker">After dinner</p>
+              <h3>Lazy Bird</h3>
+              <p>
+                Cocktails, live music, and nowhere else to be. Just us,
+                winding the night down the slow way.
+              </p>
+              <p class="cheesy">Save me a slow dance?</p>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <button class="cta cta-final" id="finale-btn" type="button" hidden>
+        One last thing…
+      </button>
+    </section>
+
+    <!-- SCENE 3: Finale -->
+    <section class="scene scene-finale" id="scene-finale" data-scene="finale" hidden>
+      <div class="finale-card">
+        <p class="eyebrow">happy one year</p>
+        <h2 class="finale-title">Rachelle,</h2>
+        <p class="finale-line">
+          Thank you for a year of laughter, late nights, and making ordinary
+          Tuesdays feel like a plot twist.
+        </p>
+        <p class="handwritten big">I love you. Let’s go make tonight unforgettable.</p>
+        <p class="finale-signature">— forever yours (and slightly cheesy)</p>
+        <div class="timeline-chip" aria-label="Tonight at a glance">
+          <span>6:30 Photo Booth</span>
+          <span>→</span>
+          <span>7:30 Momotaro</span>
+          <span>→</span>
+          <span>Lazy Bird</span>
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
